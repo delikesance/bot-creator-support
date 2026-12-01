@@ -1,5 +1,7 @@
 # Bot Discord de support par tickets
 
+![Support par tickets : chaque demande Discord devient un ticket privé, traité depuis un seul panel](docs/cover.png)
+
 Un bot Discord qui transforme chaque demande en **ticket privé**, et un **panel web** pour y répondre depuis un seul endroit, sur un ou plusieurs serveurs. Bun, TypeScript, SQLite, aucune base externe.
 
 ![Liste des tickets](docs/panel.png)
